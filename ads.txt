@@ -1,7 +1,7 @@
 # Infolinks - Updated 09/11/2026
 MANAGERDOMAIN=infolinks.com
 CONTACT=compliance@infolinks.com
-OWNERDOMAIN=winnipesaukee.com
+OWNERDOMAIN=weirscam.com
 infolinks.com, 3450937, direct
 pubmatic.com, 156872, reseller, 5d62403b186f2ace
 xandr.com, 3251, reseller
