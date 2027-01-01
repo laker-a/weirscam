@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Exclude the homepage itself and existing static assets (CSS, JS, images) so the site renders properly
+RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_URI} !^/index\.(html|php)$ [NC]
+
+# Redirect everything else on lakehost.us to the homepage
+RewriteRule ^ https://weirscam.com/ [R=301,L]
